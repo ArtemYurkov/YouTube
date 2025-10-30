@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>YouTube</title>
+    <link rel="icon" href="icons/YouTube-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/video.css">
+    <link rel="stylesheet" href="styles/sidebar.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="left-section">
+        <img class="hamburger-menu" src="icons/hamburger-menu.svg">
+        <img class="youtube-logo" src="icons/youtube-logo.svg">
+      </div>
+      <div class="middle-section">
+        <input class="search-bar" type="text" placeholder="Search">
+        <button class="search-button">
+          <img class="search-icon" src="icons/search.svg">
+          <div class="tooltip">Search</div>
+        </button>
+        <button class="voice-search-button">
+          <img class="voice-search-icon" src="icons/voice-search-icon.svg">
+          <div class="tooltip">Search with your voice</div>
+        </button>
+      </div>
+      <div class="right-section">
+        <div class="upload-icon-container">
+          <img class="upload-icon" src="icons/upload.svg">
+          <div class="tooltip">Create</div>
+        </div>
+        <div class="youtube-apps-icon-container">
+          <img class="youtube-apps-icon" src="icons/youtube-apps.svg">
+          <div class="tooltip">YouTube apps</div>
+        </div>
+        <div class="notifications-icon-container">
+          <img class="notifications-icon" src="icons/notifications.svg">
+          <div class="notifications-count">3</div>
+          <div class="tooltip">Notifications</div>
+        </div>
+        <img class="current-user-picture" src="channel-pictures/my-channel.jpg">
+      </div>
+    </header>
+    <nav class="sidebar">
+      <div class="sidebar-link">
+        <img src="icons/home.svg">
+        <div>Home</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/explore.svg">
+        <div>Explore</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/subscriptions.svg">
+        <div>Subscriptions</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/originals.svg">
+        <div>Originals</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/youtube-music.svg">
+        <div>YouTube Music</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="icons/library.svg">
+        <div>Library</div>
+      </div>
+    </nav>
+    <main>
+      <section class="video-grid">
+        <!--Video number 1-->
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/5fb2aPlgoys?si=EcxcK7s3-J7_w8RT">
+              <img class="thumbnail" src="thumnails/video-1.avif">
+            </a>
+            <div class="video-time">
+              2:41:21
+            </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@freecodecamp">
+                  <img class="profile-picture" src="channel-pictures/profile-picture-1.jpg">
+                </a>
+                <div class="channel-tooltip">
+                  <img class="channel-tooltip-picture" src="channel-pictures/profile-picture-1.jpg">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      freeCodeCamp.org
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      11.2M subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="video-info">
+              <a href="https://youtu.be/5fb2aPlgoys?si=EcxcK7s3-J7_w8RT" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  JavaScript DOM Manipulation &#8211; Full Course for Beginners
+                </p>
+              </a>
+              <a href="https://www.youtube.com/@freecodecamp" target="_blank" class="video-author-link">
+                <p class="video-author">
+                  freeCodeCamp.org
+                </p>
+              </a>
+              <p class="video-stats">
+                1.3M views &#183; 3 years ago
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Video number 2-->
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/UkZzM-jxLv4?si=5U33aTYOLF_GKdcE">
+              <img class="thumbnail" src="thumnails/video-2.avif">
+            </a>
+            <div class="video-time">
+              6:29:42
+            </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@Intellipaat">
+                  <img class="profile-picture" src="channel-pictures/profile-picture-2.jpg">
+                </a>
+                <div class="channel-tooltip">
+                  <img class="channel-tooltip-picture" src="channel-pictures/profile-picture-2.jpg">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Intellipaat
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      12.3M subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="video-info">
+              <a href="https://youtu.be/UkZzM-jxLv4?si=5U33aTYOLF_GKdcE" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  Artificial Intelligence Tutorial | Artificial Intelligence Course | Intellipaat
+                </p>
+              </a>
+              <a href="https://www.youtube.com/@Intellipaat" target="_blank" class="video-author-link">
+                <p class="video-author">
+                  Intellipaat
+                </p>
+              </a>
+              <p class="video-stats">
+                1.6M views &#183; 5 years ago
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Video number 3-->
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/N775KsWQVkw?si=nrApeWe9UB1eSuf_">
+              <img class="thumbnail" src="thumnails/video-3.jpg">
+            </a>
+            <div class="video-time">
+              10:35
+            </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@Brackeys">
+                  <img class="profile-picture" src="channel-pictures/profile-picture-3.jpg">
+                </a>
+                <div class="channel-tooltip">
+                  <img class="channel-tooltip-picture" src="channel-pictures/profile-picture-3.jpg">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Brackeys
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      1.91M subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="video-info">
+              <a href="https://youtu.be/N775KsWQVkw?si=nrApeWe9UB1eSuf_" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  HOW TO PROGRAM - Getting Started &#8211; Full Course for Beginners
+                </p>
+              </a>
+              <a href="https://www.youtube.com/@Brackeys" target="_blank" class="video-author-link">
+                <p class="video-author">
+                  Brackeys
+                </p>
+              </a>
+              <p class="video-stats">
+                3.1M views &#183; 5 years ago
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Video number 4-->
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/kQ8DGP9p2LY?si=6h5v0BzLNWoEiyAX">
+              <img class="thumbnail" src="thumnails/video-4.jpg">
+            </a>
+            <div class="video-time">
+              4:24:42
+            </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@ClearCode">
+                  <img class="profile-picture" src="channel-pictures/profile-picture-4.jpg">
+                </a>
+                <div class="channel-tooltip">
+                  <img class="channel-tooltip-picture" src="channel-pictures/profile-picture-4.jpg">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Clear Code
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      244K subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="video-info">
+              <a href="https://youtu.be/kQ8DGP9p2LY?si=6h5v0BzLNWoEiyAX" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  The ultimate introcuction to PySimpleGUI [ Creating apps in Python]
+                </p>
+              </a>
+              <a href="https://www.youtube.com/@ClearCode" target="_blank" class="video-author-link">
+                <p class="video-author">
+                  Clear Code
+                </p>
+              </a>
+              <p class="video-stats">
+                227K views &#183; 3 years ago
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Video number 5-->
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/e-hGCPaRZYk?si=DQlxWfXDO7rvg2w7">
+              <img class="thumbnail" src="thumnails/video-5.jpg">
+            </a>
+            <div class="video-time">
+              3:40:12
+            </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@TraversyMedia">
+                  <img class="profile-picture" src="channel-pictures/profile-picture-5.jpg">
+                </a>
+                <div class="channel-tooltip">
+                  <img class="channel-tooltip-picture" src="channel-pictures/profile-picture-5.jpg">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Traversy Media
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      2.38M subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="video-info">
+              <a href="https://youtu.be/e-hGCPaRZYk?si=DQlxWfXDO7rvg2w7" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  Ambient Sound Mixer - JavaScript OOP Project - 3.5+ Hours
+                </p>
+              </a>
+              <a href="https://www.youtube.com/@TraversyMedia" target="_blank" class="video-author-link">
+                <p class="video-author">
+                  Traversy Media
+                </p>
+              </a>
+              <p class="video-stats">
+                12K views &#183; 1 day ago
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Video number 6-->
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/7wYXGjlkTAo?si=u-QEZ02nJWpd7QjK">
+              <img class="thumbnail" src="thumnails/video-6.jpg">
+            </a>
+            <div class="video-time">
+              2:24
+            </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@NetNinja">
+                  <img class="profile-picture" src="channel-pictures/profile-picture-6.jpg">
+                </a>
+                <div class="channel-tooltip">
+                  <img class="channel-tooltip-picture" src="channel-pictures/profile-picture-6.jpg">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Net Ninja
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      1.79M subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="video-info">
+              <a href="https://youtu.be/7wYXGjlkTAo?si=u-QEZ02nJWpd7QjK" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  New Git & GitHub Masterclass Course!
+                </p>
+              </a>
+              <a href="https://www.youtube.com/@NetNinja" target="_blank" class="video-author-link">
+                <p class="video-author">
+                  Net Ninja
+                </p>
+              </a>
+              <p class="video-stats">
+                10K views &#183; 1 month ago
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Video number 7-->
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/xIfSwINNM40?si=qfTRQMODU5QJjxxQ">
+              <img class="thumbnail" src="thumnails/video-7.jpg">
+            </a>
+            <div class="video-time">
+              10:29:46
+            </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@WebDevSimplified">
+                  <img class="profile-picture" src="channel-pictures/profile-picture-7.jpg">
+                </a>
+                <div class="channel-tooltip">
+                  <img class="channel-tooltip-picture" src="channel-pictures/profile-picture-7.jpg">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Web Dev Simplified
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      1.74M subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="video-info">
+              <a href="https://youtu.be/xIfSwINNM40?si=qfTRQMODU5QJjxxQ" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  Build an AI-Powered Job Board From Scratch with Next.js 15, Drizzle, Tailwind
+                </p>
+              </a>
+              <a href="https://www.youtube.com/@WebDevSimplified" target="_blank" class="video-author-link">
+                <p class="video-author">
+                  Web Dev Simplified
+                </p>
+              </a>
+              <p class="video-stats">
+                64K views &#183; 3 months ago
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Video number 8-->
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/WoNmm4YS8e4?si=E_LgU4iTUyV8FmQD">
+              <img class="thumbnail" src="thumnails/video-8.jpg">
+            </a>
+            <div class="video-time">
+              6:43:56
+            </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@TechWithTim">
+                  <img class="profile-picture" src="channel-pictures/profile-picture-8.jpg">
+                </a>
+                <div class="channel-tooltip">
+                  <img class="channel-tooltip-picture" src="channel-pictures/profile-picture-8.jpg">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Tech With Tim
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      1.88M subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="video-info">
+              <a href="https://youtu.be/WoNmm4YS8e4?si=E_LgU4iTUyV8FmQD" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  6 Hours of JavaScript Projects - From Beginner to Advanced
+                </p>
+              </a>
+              <a href="https://www.youtube.com/@TechWithTim" target="_blank" class="video-author-link">
+                <p class="video-author">
+                  Tech Wigh Tim
+                </p>
+              </a>
+              <p class="video-stats">
+                21K views &#183; 1 month ago
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Video number 9-->
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/Gg_cwHFy9h0?si=jc3LLU8tip16w5gf">
+              <img class="thumbnail" src="thumnails/video-9.jpg">
+            </a>
+            <div class="video-time">
+              9:59:11
+            </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@edurekaIN">
+                  <img class="profile-picture" src="channel-pictures/profile-picture-9.jpg">
+                </a>
+                <div class="channel-tooltip">
+                  <img class="channel-tooltip-picture" src="channel-pictures/profile-picture-9.jpg">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      edureka!
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      4.42M subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="video-info">
+              <a href="https://youtu.be/Gg_cwHFy9h0?si=jc3LLU8tip16w5gf" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  Cybersecurity Full Course 2025 | Cyber Security Tutorial for Beginners | Cybersecurity | Edureka
+                </p>
+              </a>
+              <a href="https://www.youtube.com/@edurekaIN" target="_blank" class="video-author-link">
+                <p class="video-author">
+                  edureka!
+                </p>
+              </a>
+              <p class="video-stats">
+                5.4K views &#183; 3 weeks ago
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Video number 10-->
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/OSBo9qcpRfw?si=tjFKlYq42-sUY48-">
+              <img class="thumbnail" src="thumnails/video-10.jpg">
+            </a>
+            <div class="video-time">
+              11:54
+            </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@Codevolution">
+                  <img class="profile-picture" src="channel-pictures/profile-picture-10.jpg">
+                </a>
+                <div class="channel-tooltip">
+                  <img class="channel-tooltip-picture" src="channel-pictures/profile-picture-10.jpg">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Codevolution
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      739K subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="video-info">
+              <a href="https://youtu.be/OSBo9qcpRfw?si=tjFKlYq42-sUY48-" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  Cursor vs Claude Code | The Ultimate Comparison Guide
+                </p>
+              </a>
+              <a href="https://www.youtube.com/@Codevolution" target="_blank" class="video-author-link">
+                <p class="video-author">
+                  Codevolution
+                </p>
+              </a>
+              <p class="video-stats">
+                49K views &#183; 1 month ago
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Video number 11-->
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/0ZUkQF6boNg?si=9WtugbkHqk3rxGi7">
+              <img class="thumbnail" src="thumnails/video-11.jpg">
+            </a>
+            <div class="video-time">
+              15:35
+            </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@syntaxfm">
+                  <img class="profile-picture" src="channel-pictures/profile-picture-11.jpg">
+                </a>
+                <div class="channel-tooltip">
+                  <img class="channel-tooltip-picture" src="channel-pictures/profile-picture-11.jpg">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Syntax
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      429K subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="video-info">
+              <a href="https://youtu.be/0ZUkQF6boNg?si=9WtugbkHqk3rxGi7" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  AI Coding Sucks
+                </p>
+              </a>
+              <a href="https://www.youtube.com/@syntaxfm" target="_blank" class="video-author-link">
+                <p class="video-author">
+                  Syntax
+                </p>
+              </a>
+              <p class="video-stats">
+                172K views &#183; 6 days ago
+              </p>
+            </div>
+          </div>
+        </div>
+        <!--Video number 12-->
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://youtu.be/vDc_vxw8pvg?si=WBeGUc_w8S9PsDdD">
+              <img class="thumbnail" src="thumnails/video-12.jpg">
+            </a>
+            <div class="video-time">
+              14:07
+            </div>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <div class="profile-picture-container">
+                <a href="https://www.youtube.com/@tekta-ai">
+                  <img class="profile-picture" src="channel-pictures/profile-picture-12.jpg">
+                </a>
+                <div class="channel-tooltip">
+                  <img class="channel-tooltip-picture" src="channel-pictures/profile-picture-12.jpg">
+                  <div>
+                    <div class="channel-tooltip-name">
+                      Tekta AI
+                    </div>
+                    <div class="channel-tooltip-stats">
+                      723K subscribers
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="video-info">
+              <a href="https://youtu.be/vDc_vxw8pvg?si=WBeGUc_w8S9PsDdD" target="_blank" class="video-title-link">
+                <p class="video-title">
+                  Introduction to Automation: ChatGPT 5 & n8n
+                </p>
+              </a>
+              <a href="https://www.youtube.com/@tekta-ai" target="_blank" class="video-author-link">
+                <p class="video-author">
+                  Tekta AI
+                </p>
+              </a>
+              <p class="video-stats">
+                2.2K views &#183; 2 months ago
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
